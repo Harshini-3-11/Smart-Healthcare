@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const { createRecord, getRecords, getRecord, deleteRecord, getDashboardStats } = require('../controllers/recordController');
+const auth = require('../middleware/auth');
+router.get('/dashboard', auth, getDashboardStats);
+router.get('/', auth, getRecords);
+router.get('/:id', auth, getRecord);
+router.post('/', auth, createRecord);
+router.delete('/:id', auth, deleteRecord);
+module.exports = router;
