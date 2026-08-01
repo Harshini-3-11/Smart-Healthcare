@@ -100,7 +100,7 @@ npm start
 ## 🔑 Demo Login Credentials
 ```
 Email:    demo@healthcare.com
-Password: demo123
+Password: demo1234
 ```
 
 ---
